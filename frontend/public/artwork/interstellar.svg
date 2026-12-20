@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="space" cx="74%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#1e1b2e"/>
+      <stop offset="50%" stop-color="#0b0c16"/>
+      <stop offset="100%" stop-color="#050508"/>
+    </radialGradient>
+    <radialGradient id="ringGlow" cx="74%" cy="46%" r="30%">
+      <stop offset="0%" stop-color="#fff7ed" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#space)"/>
+  <ellipse cx="940" cy="340" rx="340" ry="180" fill="url(#ringGlow)"/>
+  <!-- Gargantua Black Hole -->
+  <ellipse cx="940" cy="340" rx="290" ry="38" fill="none" stroke="#fbbf24" stroke-width="14" opacity="0.9"/>
+  <ellipse cx="940" cy="340" rx="260" ry="20" fill="none" stroke="#fef3c7" stroke-width="5" opacity="0.95"/>
+  <circle cx="940" cy="340" r="118" fill="#030305" stroke="#f59e0b" stroke-width="8"/>
+  <path d="M650 340 Q940 382 1230 340" fill="none" stroke="#fef3c7" stroke-width="8" opacity="0.9"/>
+  <!-- Stars -->
+  <g fill="#ffffff" opacity="0.7">
+    <circle cx="520" cy="140" r="2"/>
+    <circle cx="640" cy="95" r="1.5"/>
+    <circle cx="1180" cy="120" r="2"/>
+    <circle cx="720" cy="540" r="1.8"/>
+    <circle cx="1120" cy="590" r="2"/>
+  </g>
+</svg>

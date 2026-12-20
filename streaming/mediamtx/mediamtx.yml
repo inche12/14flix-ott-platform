@@ -1,0 +1,25 @@
+# MediaMTX configuration for Phase 4 Live Streaming (OBS -> MediaMTX -> HLS + Prometheus)
+logLevel: info
+
+metrics: yes
+metricsAddress: :9998
+
+rtmp: yes
+rtmpAddress: :1935
+
+srt: yes
+srtAddress: :8890
+
+hls: yes
+hlsAddress: :8888
+hlsAllowOrigin: '*'
+hlsVariant: lowLatency
+hlsSegmentCount: 7
+hlsSegmentDuration: 2s
+hlsPartDuration: 200ms
+
+paths:
+  live:
+    source: publisher
+  all_others:
+    source: publisher

@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #E50914;
+  --brand-bg: #141414;
+  --brand-surface: #1F1F1F;
+  --brand-surface-hover: #2A2A2A;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--brand-bg);
+    color: #ffffff;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.safe-pb {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.safe-pt {
+  padding-top: env(safe-area-inset-top);
+}
+
+.hero-vignette-bottom {
+  background: linear-gradient(
+    180deg,
+    rgba(20, 20, 20, 0) 0%,
+    rgba(20, 20, 20, 0.35) 55%,
+    var(--brand-bg) 100%
+  );
+}
+
+.hero-vignette-left {
+  background: linear-gradient(
+    90deg,
+    rgba(20, 20, 20, 0.92) 0%,
+    rgba(20, 20, 20, 0.55) 42%,
+    rgba(20, 20, 20, 0) 80%
+  );
+}
+
+.top10-rank-stroke {
+  -webkit-text-stroke: 3px #595959;
+  color: #141414;
+  text-shadow: 0 8px 24px rgba(0, 0, 0, 0.75);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}

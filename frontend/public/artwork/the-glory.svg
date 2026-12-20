@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="glBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111111"/>
+      <stop offset="55%" stop-color="#272018"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#glBg)"/>
+  <!-- Go Board Grid & Stones -->
+  <g stroke="#d4af37" stroke-opacity="0.28" stroke-width="2">
+    <line x1="680" y1="120" x2="1220" y2="120"/>
+    <line x1="680" y1="220" x2="1220" y2="220"/>
+    <line x1="680" y1="320" x2="1220" y2="320"/>
+    <line x1="680" y1="420" x2="1220" y2="420"/>
+    <line x1="680" y1="520" x2="1220" y2="520"/>
+    <line x1="760" y1="80" x2="760" y2="600"/>
+    <line x1="880" y1="80" x2="880" y2="600"/>
+    <line x1="1000" y1="80" x2="1000" y2="600"/>
+    <line x1="1120" y1="80" x2="1120" y2="600"/>
+  </g>
+  <circle cx="880" cy="320" r="32" fill="#f5f5f4" opacity="0.9"/>
+  <circle cx="1000" cy="320" r="32" fill="#18181b" stroke="#d4af37" stroke-width="3"/>
+  <circle cx="1000" cy="420" r="32" fill="#f5f5f4" opacity="0.85"/>
+  <circle cx="880" cy="420" r="32" fill="#18181b" stroke="#d4af37" stroke-width="3"/>
+</svg>

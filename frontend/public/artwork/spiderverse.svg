@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="svBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14091e"/>
+      <stop offset="50%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#svBg)"/>
+  <!-- Multiverse Portal Rings -->
+  <circle cx="950" cy="340" r="240" fill="none" stroke="#ec4899" stroke-width="10" stroke-dasharray="28 14" opacity="0.85"/>
+  <circle cx="950" cy="340" r="180" fill="none" stroke="#38bdf8" stroke-width="8" stroke-dasharray="18 10" opacity="0.9"/>
+  <circle cx="950" cy="340" r="120" fill="none" stroke="#facc15" stroke-width="6" opacity="0.9"/>
+  <!-- Web Lines -->
+  <g stroke="#ffffff" stroke-opacity="0.25" stroke-width="2">
+    <line x1="950" y1="340" x2="640" y2="80"/>
+    <line x1="950" y1="340" x2="1280" y2="110"/>
+    <line x1="950" y1="340" x2="1280" y2="580"/>
+    <line x1="950" y1="340" x2="620" y2="660"/>
+  </g>
+</svg>
